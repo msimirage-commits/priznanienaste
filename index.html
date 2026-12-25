@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#160b12"><title>Моей любимой ❤️</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;padding:24px 16px;display:grid;place-items:center;overflow-x:hidden;color:#fff0f4;font-family:Georgia,serif;background:radial-gradient(ellipse at 50% 12%,#572139 0,transparent 48%),linear-gradient(145deg,#09070c,#1b0b15 58%,#09070c)}
+#stars,#hearts{position:fixed;inset:0;overflow:hidden;pointer-events:none}.star{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff;opacity:.5;animation:twinkle 3s infinite}@keyframes twinkle{50%{opacity:.12;transform:scale(.6)}}
+.card{position:relative;width:min(700px,100%);padding:clamp(25px,6vw,54px);border:1px solid #e8a4bb44;border-radius:26px;background:linear-gradient(145deg,#2c111fe8,#110a11ed);box-shadow:0 25px 100px #0009;text-align:center;backdrop-filter:blur(12px);animation:appear .8s ease both}
+@keyframes appear{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.eyebrow{font:11px Arial,sans-serif;letter-spacing:.23em;text-transform:uppercase;color:#e7a5b7}.heart{font-size:40px;color:#ff8eaa;margin:17px 0;text-shadow:0 0 28px #ff4778;animation:pulse 2s infinite}@keyframes pulse{50%{transform:scale(1.12)}}
+h1{font-size:clamp(34px,7vw,57px);font-weight:normal;line-height:1.1;margin:12px 0 18px}h2{font-size:clamp(23px,5vw,31px);font-weight:normal;line-height:1.4;color:#ffe1e9}
+p{font-size:18px;line-height:1.75;color:#e8cbd4}.muted{font:12px/1.6 Arial,sans-serif;color:#b99aa6}
+button{border:1px solid #ffbed088;border-radius:999px;padding:14px 25px;color:#fff5f7;background:linear-gradient(100deg,#a8335a,#d85a7b);font:14px Arial,sans-serif;cursor:pointer;margin-top:12px}
+button:disabled{opacity:.4;cursor:not-allowed}textarea{display:block;width:100%;min-height:112px;margin:20px 0 8px;padding:15px;border:1px solid #d88ba566;border-radius:14px;resize:vertical;background:#130b12;color:#fff0f4;font:16px/1.5 Arial,sans-serif;outline:none}textarea:focus{border-color:#ff8eaa;box-shadow:0 0 0 3px #ff8eaa22}
+.progress{height:3px;background:#ffffff1a;border-radius:8px;margin:22px 0 8px;overflow:hidden}#bar{height:100%;width:0;background:#ff8eaa;transition:width .35s}.small{font:11px Arial,sans-serif;color:#b99aa6;letter-spacing:.1em}#stage{min-height:260px}#final{display:none;text-align:left}#final.show{display:block;animation:appear .9s ease both}.letter p{margin:0 0 17px}.sign{text-align:right;color:#f2a9bd;font-style:italic}.float{position:absolute;bottom:-30px;color:#ff8eaa;animation:up 8s linear forwards;text-shadow:0 0 12px #ff4778}@keyframes up{10%{opacity:.7}100%{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+@media(max-width:480px){.card{border-radius:20px}p{font-size:16px}}
+</style></head>
+<body><div id="stars"></div><div id="hearts"></div>
+<main class="card">
+<div class="eyebrow">несколько важных слов</div><div class="heart">♥</div>
+<section id="welcome">
+<h1>Я сделал это<br>Для тебя</h1>
+<p>Я понимаю, что тебе нужно время отдохнуть. Я не хочу торопить тебя или требовать каких-либо решений. Просто я решил быть с тобой не плаксивым и грустным, а романтичным и чутким.</p>
+<p class="muted">Если тебе комфортно, ответь на несколько вопросов. Здесь нет правильных ответов — и ты можешь не отвечать на вопросы на которые отвечать не хочется.</p>
+<button id="start">Начать</button>
+</section>
+<section id="stage" hidden>
+<div class="progress"><div id="bar"></div></div><div class="small" id="counter"></div>
+<h2 id="question"></h2><p class="muted" id="subtext">Можешь ответить так, как чувствуешь. Можно пропустить вопрос.</p>
+<textarea id="reply" placeholder="Твой ответ (необязательно)…"></textarea>
+<button id="next">Далее</button>
+</section>
+<section id="final" class="letter">
+<h1>То, что я хотел сказать</h1>
+<p>Я знаю, что ты устала. Мне жаль, если в наших отношениях было то, что причиняло тебе тяжесть или боль.</p>
+<p>За время пока я тут, я понял, что я не могу тебя потерять и ты очень дорога мне. Я скучаю по тебе и очень сильно люблю. Мои чувства не исчезли, так же не исчезну я, я всегда буду рядом, и я не хочу скрывать это.</p>
+<p>Я не отправляю это письмо, чтобы давить на тебя или заставить вернуться. Тебе не нужно отвечать взаимностью, я всё пойму, даже обычного слова, что это мило будет достаточно. Я принимаю твои чувства и твои решения.</p>
+<p>Если вдруг ты сама захочешь поговорить, я всегда буду рядом, А если захочешь снова быть вместе — Я сделаю всё, что бы снова не терять тебя. А если тебе нужно больше времени или ты чувствуешь иначе, я постараюсь это принять.</p>
+<p>Просто хотел, чтобы ты знала: ты была и остаёшься для меня важным человеком. Моей милой Настей, с милой улыбкой и всегда приятно пахнущими волосами).</p>
+<h2 style="text-align:center;color:#ff9ab3">Я всё ещё люблю тебя. ❤️</h2>
+<p class="sign">От всего сердца.</p>
+</section>
+<div class="small" style="margin-top:24px;text-align:center">Твой любящий Ринат.</div>
+</main>
+<script>
+const questions=[
+"Как ты себя чувствуешь сейчас, как твои дела?",
+"Что сейчас делаешь? Есть какие то планы на выходные?",
+"Ты чувствуешь, что моя любовь и забота помогают тебе сейчас?",
+"Чего тебе сейчас больше всего хочется: твои любимые чипсы, любимый энергетик, или посмотреть что то?",
+"Есть ли что-то, что бы ты мне сейчас хотела сказать?"
+];
+let index=0;
+const start=document.getElementById('start'),stage=document.getElementById('stage'),reply=document.getElementById('reply'),next=document.getElementById('next');
+function show(){document.getElementById('question').textContent=questions[index];document.getElementById('counter').textContent=`ВОПРОС ${index+1} ИЗ ${questions.length}`;document.getElementById('bar').style.width=(index/questions.length*100)+'%';reply.value='';}
+start.onclick=()=>{document.getElementById('welcome').hidden=true;stage.hidden=false;show();reply.focus()};
+next.onclick=()=>{index++;if(index<questions.length){show();reply.focus()}else{stage.hidden=true;document.getElementById('final').classList.add('show')}};
+const stars=document.getElementById('stars');for(let i=0;i<75;i++){let s=document.createElement('i');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=Math.random()*4+'s';stars.appendChild(s)}
+function floatHeart(){let h=document.createElement('span');h.className='float';h.textContent=Math.random()>.5?'♥':'♡';h.style.left=Math.random()*100+'%';h.style.fontSize=(12+Math.random()*20)+'px';document.getElementById('hearts').appendChild(h);setTimeout(()=>h.remove(),8500)}setInterval(floatHeart,700);
+</script></body></html>
